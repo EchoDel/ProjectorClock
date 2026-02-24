@@ -34,8 +34,6 @@ def TFTColor(aR, aG, aB) :
      This assumes rgb 565 layout and will be incorrect for bgr.'''
   return ((aR & 0xF8) << 8) | ((aG & 0xFC) << 3) | (aB >> 3)
 
-#ScreenSize = (128, 160)
-
 class TFT(object) :
   """ define different model of ST7735, circuit board color or types (tabcolor)."""
   GREENTAB        = 0x0 # 128x160 , start col 2, start row 1, rgb
